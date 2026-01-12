@@ -1,0 +1,24 @@
+.meal-details {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.meal-details img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.meal-details button {
+  padding: 8px 12px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #eee;
+}
+
+.meal-details button:hover {
+  background-color: #ddd;
+}

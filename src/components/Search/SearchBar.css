@@ -1,0 +1,16 @@
+.search-section {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.search-section input {
+  padding: 8px;
+  margin-right: 10px;
+  width: 200px;
+}
+
+.search-section button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
